@@ -1,0 +1,27 @@
+﻿# Byte-compiled / generated files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.env
+.venv/
+venv/
+env/
+
+# IDE settings
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Data and analysis outputs
+data/processed/*
+!data/processed/.gitkeep
+figures/*.html
+
+# Reports
+reports/
+
